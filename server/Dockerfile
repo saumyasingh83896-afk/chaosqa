@@ -1,6 +1,7 @@
 # ChaosQA Playwright Backend — Ready for Railway / Render / Fly.io
 # Uses Microsoft's official Playwright image with Chromium + OS deps pre-installed.
-FROM mcr.microsoft.com/playwright:v1.50.1-noble
+
+FROM mcr.microsoft.com/playwright:v1.66.1-noble
 
 WORKDIR /app
 
